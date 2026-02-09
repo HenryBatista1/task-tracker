@@ -1,0 +1,40 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Task Tracker</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Task Tracker</h1>
+        <form id="taskForm">
+            <!-- Task form inputs go here -->
+            <label for="taskName">Task name:</label><br>
+            <input class="field" type="text" id="taskName" name="taskName"><br><br>
+            <label for="taskDescription">Description:</label><br>
+            <textarea class="field" id="taskDescription" name="taskDescription"></textarea><br><br>
+            <label for="taskDeadline">Task deadline:</label><br>
+            <input class="field" type="date" id="taskDeadline" name="taskDeadline"><br>
+            <button id="addTaskBtn" type="submit">Add Task</button>
+        </form>
+
+        <label for="taskTable">TO-DO:</label><br>
+        <table id="taskTable">
+            <!-- Task table content here -->
+        </table><br>
+
+        <label for="completedTaskTable">Completed:</label><br>
+        <table id="completedTaskTable">
+
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
